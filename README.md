@@ -1,4 +1,4 @@
-# Fractal GASA Impact Measurement Pipeline
+# GASA Impact Measurement Pipeline
 
 ## Project Overview
 
